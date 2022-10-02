@@ -1,7 +1,7 @@
 ### 👋 Hi there, I'm @wanxinran
 
-- 🎓 I'm a senior undergraduate student, class of 2022, dual degree in Computer Engineering (BS) and Mathematics (BA)
-- 🎓 I'll be a master student studying Computational Data Science, graduating in December 2023
+- 🎓 I graduated with dual degrees in Computer Engineering (BS) and Mathematics (BA) in year 2022
+- 🎓 I'll be a master student studying Computational Data Science, graduating in December 2024
 - 🌱 I’m currently learning to avoid overusing my phone
 - 💞️ I'm interested in nature, science fiction, and techology
 - 👯 I’m looking to collaborate on projects that are fun and challenging
