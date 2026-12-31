@@ -1,12 +1,17 @@
-### 👋 Hi there, I'm @wanxinran
+### 👋 Hey, I’m Xinran!
 
-- 🎓 I graduated with dual degrees in Computer Engineering (BS) and Mathematics (BA) in year 2022
-- 🎓 I'll be a master student studying Computational Data Science, graduating in December 2024
-- 🌱 I’m currently learning to avoid overusing my phone
-- 💞️ I'm interested in nature, science fiction, and techology
-- 👯 I’m looking to collaborate on projects that are fun and challenging
-- 📫 How to reach me: xr.wan0623@gmail.com
+I’m a software engineer based in the San Francisco Bay Area, currently building at Handshake AI.
 
+* 💻 Previously @ Uber and CVS Health
+* 🎓 Carnegie Mellon & Bucknell alum
+* ⚙️ Backend engineering · Distributed systems · Applied AI
+* 🌱 Curious by nature, an engineer by training, and a lifelong learner
+* 🏔️ Away from my keyboard: snowboarding, hiking, badminton, tennis, and science fiction
+* 📫 Reach me at: xrwan0623@gmail.com
+
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 <!--
 **wanxinran/wanxinran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
