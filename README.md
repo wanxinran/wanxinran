@@ -11,6 +11,11 @@ I’m a software engineer based in the San Francisco Bay Area, currently buildin
 
 
 <!--START_SECTION:waka-->
+
+```txt
+No activity tracked
+```
+
 <!--END_SECTION:waka-->
 
 <!--
